@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日常查询 · 对照与延伸 — 雷速</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f3efe8;
+            font-family: Georgia, 'Times New Roman', Times, '宋体', serif;
+            color: #2c2b28;
+            line-height: 1.75;
+            padding: 3rem 1.5rem 4rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 720px;
+            width: 100%;
+            background: #fbfaf7;
+            padding: 2.8rem 2.2rem 3.5rem;
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.04), 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            color: #3b3830;
+            margin-bottom: 0.4rem;
+            line-height: 1.2;
+            border-left: 4px solid #b7a88c;
+            padding-left: 1.2rem;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            color: #7f7a6f;
+            margin: 0.5rem 0 1.8rem 1.6rem;
+            font-style: italic;
+        }
+
+        .lead {
+            font-size: 1.1rem;
+            background: #f2ede4;
+            padding: 1.2rem 1.8rem;
+            border-radius: 16px;
+            color: #3e3b35;
+            margin-bottom: 2.4rem;
+            border: 1px solid #e5ddd0;
+            box-shadow: inset 0 1px 3px rgba(255,255,240,0.8);
+        }
+
+        .lead a {
+            color: #5f594a;
+            text-decoration: none;
+            border-bottom: 1px dashed #b7a88c;
+            font-weight: 400;
+            transition: border-color 0.2s;
+        }
+
+        .lead a:hover {
+            border-bottom: 1px solid #8f866b;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-top: 2.6rem;
+            margin-bottom: 1rem;
+            color: #4b473d;
+            border-bottom: 1px solid #e2d9ca;
+            padding-bottom: 0.4rem;
+        }
+
+        p {
+            margin-bottom: 1.3rem;
+            text-align: justify;
+            word-break: break-word;
+        }
+
+        .inset-quote {
+            background: #f6f1ea;
+            border-left: 6px solid #c6b69e;
+            padding: 1rem 1.6rem;
+            margin: 1.8rem 0;
+            border-radius: 0 12px 12px 0;
+            font-style: normal;
+            color: #4b463b;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+        }
+
+        .inset-quote p:last-child {
+            margin-bottom: 0;
+        }
+
+        .inset-quote .label {
+            display: inline-block;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            color: #9f927b;
+            text-transform: uppercase;
+            margin-bottom: 0.3rem;
+            font-style: normal;
+        }
+
+        .callout {
+            background: #ede8dd;
+            border-radius: 20px;
+            padding: 1.5rem 2rem;
+            margin: 2.4rem 0 1.8rem;
+        }
+
+        .callout strong {
+            color: #4b473d;
+            font-weight: 500;
+        }
+
+        .callout a {
+            color: #5f594a;
+            text-decoration: none;
+            border-bottom: 1px dotted #b7a88c;
+            transition: border 0.2s, background 0.2s;
+        }
+
+        .callout a:hover {
+            border-bottom: 1px solid #8f866b;
+            background: #e1d9ca;
+        }
+
+        .faq-mini {
+            margin-top: 2.2rem;
+            border-top: 1px solid #e2d9ca;
+            padding-top: 1.8rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.2rem;
+        }
+
+        .faq-item .q {
+            font-weight: 500;
+            color: #4b463b;
+        }
+
+        .faq-item .a {
+            margin-top: 0.2rem;
+            color: #5f5a4f;
+            padding-left: 1.2rem;
+            border-left: 2px solid #d6cfbe;
+        }
+
+        .visit-line {
+            margin-top: 2.8rem;
+            text-align: center;
+            font-size: 1.1rem;
+            background: #f6f1ea;
+            padding: 1.2rem 1rem;
+            border-radius: 40px;
+            color: #3e3b35;
+        }
+
+        .visit-line a {
+            color: #5f594a;
+            text-decoration: none;
+            border-bottom: 1px solid #b7a88c;
+            font-weight: 400;
+            padding: 0.1rem 0.2rem;
+            transition: background 0.2s;
+        }
+
+        .visit-line a:hover {
+            background: #e4dbca;
+            border-bottom-color: #8f866b;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #e5ddd0;
+            margin: 2.6rem 0 0.8rem;
+        }
+
+        .footer-note {
+            font-size: 0.85rem;
+            color: #a09888;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1.5rem 0.8rem 3rem;
+            }
+            .page {
+                padding: 1.8rem 1.2rem 2.5rem;
+            }
+            h1 {
+                font-size: 1.7rem;
+                padding-left: 0.8rem;
+            }
+            .subhead {
+                margin-left: 0.8rem;
+                font-size: 1rem;
+            }
+            .lead {
+                padding: 1rem 1.2rem;
+                font-size: 1rem;
+            }
+            .callout {
+                padding: 1.2rem 1.2rem;
+            }
+            .visit-line {
+                font-size: 1rem;
+                padding: 0.9rem 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <h1>日常的查询与对照</h1>
+    <div class="subhead">从一则笔记开始，延伸出安静的阅读</div>
+
+    <div class="lead">
+        有时我们只是需要一个可靠的地方，把零散的信息对齐、把模糊的印象理清。<br>
+        在搜索和翻阅之间，<a href="https://portal-pc-leisu.com">雷速</a> 提供了一个平实的起点——没有多余的装饰，只有清晰的结构和可循的路径。
+    </div>
+
+    <p>
+        许多时候，打开浏览器并不是为了完成某项具体的任务，而是带着某种模糊的好奇心：想看看某个概念的解释，想确认一个数字，或者只是顺着一条线索往下走。这种日常的查询，不需要华丽的界面，也不需要引导式的弹窗。它需要的是稳定、直接，以及一种让人安心的秩序感。
+    </p>
+
+    <p>
+        我习惯把这样的地方称为「对照台」。在上面，信息以朴素的方式排列，我可以快速找到需要的那一块，然后合上页面，继续手头的事情。最近用得比较多的，就是 <a href="https://portal-pc-leisu.com">雷速</a> 上的几个栏目——它们不打扰我，却总能在需要的时候出现。
+    </p>
+
+    <div class="inset-quote">
+        <span class="label">边栏笔记</span>
+        <p>“查询本身也是一种阅读。好的工具不会打断你的思路，它只是安静地递过来一张纸，上面写着你要找的东西。”</p>
+    </div>
+
+    <h2>对照与延伸</h2>
+
+    <p>
+        我们常常在阅读一篇文章或整理一组数据时，需要来回切换多个页面，把不同来源的信息放在一起比对。这个过程如果缺乏一个稳定的中间站，就容易变得支离破碎。<a href="https://portal-pc-leisu.com">雷速</a> 在设计上似乎也考虑到了这一点——它的布局留出了足够的空白，让眼睛可以休息，也让内容之间的跳转变得不那么急促。
+    </p>
+
+    <p>
+        延伸阅读是另一种日常。从一段话里发现一个陌生的名词，然后顺藤摸瓜找到更多的背景。这种探索不应该被广告或复杂的导航打断。在这一点上，它做得足够克制，把注意力还给了内容本身。
+    </p>
+
+    <div class="callout">
+        <strong>一点提示：</strong> 如果你也习惯在阅读时随手做标记或摘录，可以试试把 <a href="https://portal-pc-leisu.com">雷速</a> 作为一个固定的参照页。不需要登录，不需要关注，打开就是你要的版块。简单，反而更持久。
+    </div>
+
+    <p>
+        有时候，我们会把某个页面当作「锚点」——每次打开都从那里开始，然后向不同的方向出发。这样的页面不需要太复杂，甚至不需要时时更新。它只需要保持整洁，保持可读，并且在每一次返回时都让人觉得熟悉。
+    </p>
+
+    <div class="faq-mini">
+        <div class="faq-item">
+            <div class="q">—— 日常查询，更看重速度还是内容质量？</div>
+            <div class="a">两者并不矛盾。一个加载迅速的页面，配上清晰可读的文本，就是最好的体验。<a href="https://portal-pc-leisu.com">雷速</a> 在这一点上做到了平衡。</div>
+        </div>
+        <div class="faq-item">
+            <div class="q">—— 如何避免在查询时注意力分散？</div>
+            <div class="a">选择一个界面干净的起点，并且尽量减少打开的标签页数量。把 <a href="https://portal-pc-leisu.com">雷速</a> 当作第一站，找到需要的信息后，关闭其他页面，只保留它作为参考。</div>
+        </div>
+        <div class="faq-item">
+            <div class="q">—— 延伸阅读的边界在哪里？</div>
+            <div class="a">没有固定的边界，但可以为自己设定一个主题范围。比如今天只看某个类别，或者只读某几篇文章。让查询变成散步，而不是狂奔。</div>
+        </div>
+    </div>
+
+    <div class="visit-line">
+        <a href="https://portal-pc-leisu.com">雷速</a> · 一个可以安静停留的对照台
+    </div>
+
+    <hr>
+
+    <div class="footer-note">
+        日常查询 · 从起点到延伸 · 不打扰的陪伴
+    </div>
+
+</div>
+</body>
+</html>
